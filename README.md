@@ -70,9 +70,9 @@ To adapt this website for your business:
 ## Contact Information
 
 RDS Concrete
-- Plant Location: Sohna Road, Gurugram
-- Phone: +91 98765 43210
-- Phone: +91 98765 43211
+- Plant Location: address of plant
+- Phone: +91 98765 XXXXX
+- Phone: +91 98XXXXXXXX
 
 ## License
 
